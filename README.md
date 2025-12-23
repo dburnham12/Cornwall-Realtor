@@ -1,50 +1,36 @@
-# Airbnb Project
+# Cornwall Realtor
 
-Airbnb is a minimal clone of the popular site of the same name. It was developed using the PERN stack (PostgreSQL, Express, React, Node). It also uses GraphQL for non-RESTful queries as well as JSON Web Tokens for authentication and authorization.
+The Cornwall Realtor website is a real estate platform focused on the Cornwall, Ontario, Canada area and its surrounding communities. The site allows users to browse property listings, making it easy to explore homes for sale, view property details, and stay informed about the local real estate market.
 
-## Final
+### Cornwall Realtor - Landing Page
 
-### Airbnb - Listings Page
+Displays all neighbourhoods for which there are active listings. Clicking on a specific neighbourhood takes you to the neighbourhood page so that you can browse listings for a specific neightbourhood
 
-Displays all listings available to a user and allows the user to search for specific listings based off of their address. You do not have to be logged in to view this page.
+!["Screenshot of Landing Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/LandingPage.png)
 
-!["Screenshot of Listings Page (displaying lisings)!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/ListingsPage.png)
+#### Mobile View
 
-### Airbnb - View Listing Page
+!["Screenshot of Mobile Landing Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/LandingPageMobile.png)
 
-Displays listing information and allows a user to book a listing. You do not have to be logged in to view this page however you must be logged in to book a listing.
+### Cornwall Realtor - Neighbourhood Page
 
-!["Screenshot of Listing Page (displaying a listing)!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/ViewListingPage.png)
+Displays all listings available for a specific neighbourhood. Listings can be sorted ascendingly or descendingly and clicking on a specific listing will take you to the listing page to display more information.
 
-### Airbnb - My Listings Page
+!["Screenshot of Neighbourhood Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/Downtown.png)
 
-Displays all listings that an admin user has created. Displays similar information to the my listings page however allows an admin user to update and delete their listings.
+#### Mobile View
 
-!["Screenshot of My Listings Page!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/MyListingsPage.png)
+!["Screenshot of Moblie Neighbourhood Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/DowntownMobile.png)
 
-### Airbnb - New Listing Page
+### Cornwall Realtor - Listing Page
 
-Page that allows an admin user to create their own listings for the site.
+Displays a specific listing and all information pertaining to that specific listing.
 
-!["Screenshot of New Listing Page!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/NewListingPage.png)
+!["Screenshot of Listing Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/ListingPage.png)
 
-### Airbnb - Update Listing Page
+#### Mobile View
 
-Page that allows an admin user to make changes to a previously created listing.
-
-!["Screenshot of New Update Listing Page!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/UpdateListingPage.png)
-
-### Airbnb - My Bookings Page
-
-Displays all of the bookings that the user has made. Allows the user to cancel or update their current bookings. Users are not able to book dates that have previously been booked.
-
-!["Screenshot of My Bookings Page!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/MyBookingsPage.png)
-
-### Airbnb - Change Booking Page
-
-Allows a user to update their booking dates. A user will be allowed to book over the dates in the updated booking but will not be able to book dates that have previously been booked.
-
-!["Screenshot of Change Booking Page!"](https://github.com/dburnham1212/airbnb/blob/main/screenshots/ChangeBookingPage.png)
+!["Screenshot of Listing Page!"](https://github.com/dburnham12/Cornwall-Realtor/blob/main/Screenshots/ListingPageMobile.png)
 
 ## Getting Started
 
@@ -52,6 +38,7 @@ Server:
 
 -   Install all dependencies (using the `npm install` command).
 -   Run the development web server using the `node --watch server` command.
+-   Navigate to `http://localhost:3000/` to view the site
 
 ## Dependencies
 
