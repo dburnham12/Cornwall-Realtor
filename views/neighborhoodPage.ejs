@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/styles/global.css" />
+    <link rel="stylesheet" href="/styles/navbar.css" />
+    <link rel="stylesheet" href="/styles/pages/neighborhoodPage.css" />
+    <!-- Capitalizing the first letter of the neighborhood string, more for visual appeal than anything
+    https://stackoverflow.com/questions/1026069/how-do-i-make-the-first-letter-of-a-string-uppercase-in-javascript-->
+    <title><%= neighborhood[0].toUpperCase() + neighborhood.slice(1) %></title>
+</head>
+<body>
+    <!-- Background Image -->
+    <div id="background"></div>
+    <!-- How to include partials in your code in ejs, used so that I dont have to reprogram the navbar on each page
+    https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433 -->
+    <%- include("partials/navbar.ejs") %>
+    <main>
+        <!-- Capitalizing the first letter of the neighborhood string, more for visual appeal than anything
+        See reference above -->
+        <h1>Welcome to <%= neighborhood[0].toUpperCase() + neighborhood.slice(1) %></h1>
+        <!-- Form to send query data with ascending and descending buttons -->
+        <form action="/<%= neighborhood %>">
+            <button name="sort" value="ascending">Sort Price Ascendingly</button>
+            <button name="sort" value="descending">Sort Price Descendingly</button>
+        </form>
+        <!-- Listing card container, used to display all of the listing cards using grid in css -->
+        <div class="listing-card-container">
+            <% for(let i = 0; i < listingsForNeighborhood.length; i++) { %>
+                <!-- A listing card for each property -->
+                <div class="listing-card">
+                    <!-- Listing card title, being the address of the listing in question -->
+                    <h2><%= listingsForNeighborhood[i].address %></h2>
+                    <!-- Listing card image, being the image of the property listed -->
+                    <img src=<%= listingsForNeighborhood[i].image %> alt=<%= listingsForNeighborhood[i].address %>/>
+                    <!-- Listing card body including price and a link to view the listing -->
+                    <div class="listing-card-body">
+                        <h4>Price: <%=listingsForNeighborhood[i].price %></h4>
+                        <a href="/<%= neighborhood %>/<%= listingsForNeighborhood[i].id %>">View Listing</a>
+                    </div>
+                </div>
+            <% } %>
+        </div>
+    </main>
+    <!-- Script used for navbar functionality 
+    https://www.w3schools.com/js/js_whereto.asp -->
+    <script src="/scripts/navbar.js"></script>
+</body>
+</html>

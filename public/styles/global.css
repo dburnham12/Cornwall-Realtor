@@ -1,0 +1,52 @@
+/* Global CSS Styles used for all pages */
+
+/* 
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Background Image - Used to set a background image to a map of Cornwall, could not remember the exact syntax to make 
+the image of type cover without it repeating
+https://www.w3schools.com/htmL/html_images_background.asp
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: aliceblue;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#background {
+    background-image: url("https://www.cornwall.ca/en/resources/Maps/IMG_13941.JPG");
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.3;
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+main {
+    max-width: 80rem;
+    margin: auto;
+}
+
+h1 {
+    border: 2px solid black;
+    background-color: rgb(189, 222, 251);
+    border-radius: 1rem;
+    text-align: center;
+    padding: 1rem;
+    margin: 1rem;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3);
+}

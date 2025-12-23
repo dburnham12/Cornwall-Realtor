@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/styles/global.css" />
+    <link rel="stylesheet" href="/styles/navbar.css" />
+    <link rel="stylesheet" href="/styles/pages/listingPage.css" />
+    <!-- Display the listing address as the page name-->
+    <title><%= listing.address %></title>
+</head>
+<body>
+    <!-- Background Image -->
+    <div id="background"></div>
+    <!-- How to include partials in your code in ejs, used so that I dont have to reprogram the navbar on each page
+    https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433 -->
+    <%- include("partials/navbar.ejs") %>
+    <main>
+        <!-- Title displaying the listing address -->
+        <h1><%= listing.address %></h1>
+        <div id="listing-container">
+            <!-- Container to display the image for the listing as well as the price -->
+            <div id="listing-image-container">
+                <img src=<%= listing.image %> alt=<%= listing.address %> />
+                <h3>Price: <%= listing.price %></h3>
+            </div>
+            <!-- Container for listing info -->
+            <div id="listing-info-container">
+                <!-- General details -->
+                <h2>Details</h2>
+                <ul>
+                    <li>Postal Code: <%= listing.postalCode %></li>
+                    <li>MLS: <%= listing.MLSnumber %></li>
+                    <li>Description: <%= listing.description %></li>
+                </ul>
+                <!-- Property Summary Items -->
+                <h2>Property Summary</h2>
+                <ul>
+                    <li>Property Type: <%= listing.propertySummary.propertyType %></li>
+                    <li>Building Type: <%= listing.propertySummary.buildingType %></li>
+                    <li>Stories: <%= listing.propertySummary.storeys %></li>
+                    <li>Title: <%= listing.propertySummary.title %></li>
+                    <li>Built In: <%= listing.propertySummary.builtIn %></li>
+                    <li>Taxes: <%= listing.propertySummary.taxes %></li>
+                    <li>Parking: <%= listing.propertySummary.parking %></li>
+                </ul>
+                <!-- Builidng summary items -->
+                <h2>Building Summary</h2>
+                <ul>
+                    <li>Bedrooms: <%= listing.buildingSummary.bedrooms %></li>
+                    <li>Bathrooms: <%= listing.buildingSummary.bathrooms %></li>
+                    <!-- Joining an array by a comma and a space, used cosmetically to make the page more appealing
+                    https://stackoverflow.com/questions/5080165/join-an-array-by-a-comma-and-a-space -->
+                    <li>Building Features: <%= listing.buildingSummary.buildingFeatures.join(", ") %></li>
+                    <li>Cooling: <%= listing.buildingSummary.cooling %></li>
+                    <li>Heating: <%= listing.buildingSummary.heating %></li>
+                    <li>Sewer: <%= listing.buildingSummary.sewer %></li>
+                    <li>Water: <%= listing.buildingSummary.water %></li>
+                    <li>Size: <%= listing.buildingSummary.size %></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <!-- Script used for navbar functionality 
+    https://www.w3schools.com/js/js_whereto.asp -->
+    <script src="/scripts/navbar.js"></script>
+</body>
+</html>

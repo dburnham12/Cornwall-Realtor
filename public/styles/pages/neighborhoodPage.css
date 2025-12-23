@@ -1,0 +1,95 @@
+/* Styling used for the neighbourhood page (to show all listings for a neighbourhood) of the site */
+
+/*
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Responsive grid without media queries - Used to limit the number of media queries necessary to make the page responsive
+https://wpshout.com/snippets/css-responsive-grid-with-no-media-queries/#gref
+Flexbox - Used to align elements side by side or vertically, and to assist in creating responsive design
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+Grid - Used to align elements in a grid pattern, and assist in creating responsive design
+https://css-tricks.com/snippets/css/complete-guide-grid/
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+body {
+    padding: 50px 0 0 0;
+}
+
+.listing-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.listing-card {
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    margin: 1rem;
+    border-radius: 1rem;
+    border: 2px solid black;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+.listing-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.listing-card h2 {
+    background-color: rgb(189, 222, 251);
+    margin: 0;
+    padding: 1rem;
+    border-radius: 1rem 1rem 0 0;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+
+.listing-card-body {
+    margin: 1rem;
+}
+
+.listing-card-body h4 {
+    margin: 0 0 1rem 0;
+}
+
+main a {
+    text-decoration: none;
+    color: darkblue;
+}
+
+main a:hover {
+    color: blue;
+}
+
+form {
+    margin: 1rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+form button {
+    cursor: pointer;
+    padding: 1rem;
+    font-weight: bold;
+    background-color: lightskyblue;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    box-shadow: inset -2px -2px 2px rgba(0, 0, 0, 0.5);
+}
+
+form button:hover {
+    background-color: lightblue;
+}
+
+form button:active {
+    box-shadow: inset 2px 2px 2px rgba(0, 0, 0, 0.5);
+}

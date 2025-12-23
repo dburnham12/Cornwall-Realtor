@@ -1,0 +1,98 @@
+/* Styling used for the listing page (to show a listing) of the site */
+
+/*
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Media Queries - Used for responsive design (I could not remember the exact syntax)
+https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+Vertical Align - Used to get rid of small gap between the bottom of an image and its container
+https://www.geeksforgeeks.org/how-to-get-rid-of-the-gap-under-the-image/
+Equal Height Columns - Wanted to disable equal height columns in flexbox to allow me to add a border around the image and price
+https://stackoverflow.com/questions/33034660/how-to-disable-equal-height-columns-in-flexbox
+Flexbox - Used to align elements side by side or vertically, and to assist in creating responsive design
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+body {
+    padding: 50px 0 0 0;
+}
+
+#listing-container {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: aliceblue;
+    display: flex;
+    align-items: flex-start;
+    border: 2px solid black;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+#listing-image-container {
+    border: 2px solid black;
+    border-radius: 1rem;
+}
+
+#listing-image-container img {
+    height: 400px;
+    width: 400px;
+    object-fit: cover;
+    border-radius: 1rem 1rem 0 0;
+    vertical-align: bottom;
+}
+
+#listing-image-container h3 {
+    padding: 1rem;
+    margin: 0;
+    background-color: rgb(189, 222, 251);
+    border-radius: 0 0 1rem 1rem;
+}
+
+#listing-info-container {
+    margin: 0 1rem;
+}
+
+#listing-info-container h2 {
+    border: 2px solid black;
+    padding: 1rem;
+    border-radius: 0 1rem 1rem 1rem;
+    background-color: rgb(189, 222, 251);
+    margin: 0;
+}
+
+#listing-info-container ul {
+    padding: 0 1rem;
+    list-style: none;
+}
+
+#listing-info-container ul li {
+    padding: 0.25rem;
+}
+
+@media only screen and (max-width: 900px) {
+    #listing-image-container {
+        margin-bottom: 1rem;
+    }
+
+    #listing-container img {
+        width: 100%;
+        display: block;
+        margin: auto;
+    }
+
+    #listing-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #listing-info-container {
+        margin: 0;
+    }
+}

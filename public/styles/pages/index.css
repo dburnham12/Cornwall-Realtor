@@ -1,0 +1,127 @@
+/* Styling used for the index page (Home Page) of the site */
+
+/*
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Media Queries - Used for responsive design (I could not remember the exact syntax)
+https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+Vertical Align - Used to get rid of small gap between the bottom of an image and its container
+https://www.geeksforgeeks.org/how-to-get-rid-of-the-gap-under-the-image/
+Responsive grid without media queries - Used to limit the number of media queries necessary to make the page responsive
+https://wpshout.com/snippets/css-responsive-grid-with-no-media-queries/#gref
+Centering images using margin auto - I know margin auto should center an element however didnt realize for images 
+I needed to change it to a block level element first as it is originally an inline-block level element
+https://stackoverflow.com/questions/3015223/why-doesnt-marginauto-center-an-image
+Flexbox - Used to align elements side by side or vertically, and to assist in creating responsive design
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+Grid - Used to align elements in a grid pattern, and assist in creating responsive design
+https://css-tricks.com/snippets/css/complete-guide-grid/
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+#main-container {
+    display: flex;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: aliceblue;
+    border-radius: 1rem;
+    border: 2px solid black;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+#location-container {
+    width: 100%;
+    padding: 0 0.5rem;
+    text-align: center;
+}
+
+#logo-container img {
+    height: 350px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+h3 {
+    background-color: rgb(189, 222, 251);
+    padding: 0.5rem;
+    border-radius: 1rem;
+    margin: 0;
+    border: 2px solid black;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    justify-content: center;
+}
+
+li {
+    margin: 0.25rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    min-width: 150px;
+}
+
+li p {
+    margin: 0;
+    padding: 1rem 0;
+}
+
+li img {
+    height: 200px;
+    width: 100%;
+    border-radius: 0 0 10px 10px;
+    margin: 0rem;
+    object-fit: cover;
+    vertical-align: bottom;
+    border-top: 2px solid black;
+}
+
+a {
+    border-radius: 10px;
+    color: darkblue;
+    text-decoration: none;
+    background-color: rgb(141, 202, 255);
+}
+
+a:hover {
+    color: blue;
+    opacity: 0.8;
+}
+
+@media only screen and (max-width: 1300px) {
+    #logo-container {
+        width: 100%;
+    }
+
+    #logo-container img {
+        margin: 0 auto;
+        display: block;
+    }
+
+    #main-container {
+        flex-direction: column;
+    }
+
+    #location-container {
+        padding: 1rem 0;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    #logo-container img {
+        width: 100%;
+        height: auto;
+    }
+}

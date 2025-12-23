@@ -1,0 +1,119 @@
+/* Styling used for the index page (Home Page) of the site */
+
+/*
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Media Queries - Used for responsive design (I could not remember the exact syntax)
+https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+Vertical Align - Used to get rid of small gap between the bottom of an image and its container
+https://www.geeksforgeeks.org/how-to-get-rid-of-the-gap-under-the-image/
+Navbar Dropdown - Used as a reference when creating the dropdown menu for smaller screens
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_responsive_navbar_dropdown
+Flexbox - Used to align elements side by side or vertically, and to assist in creating responsive design
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+nav {
+    display: flex;
+    background-color: aliceblue;
+    border-bottom: 1px solid black;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav img {
+    height: 50px;
+    width: 50px;
+    vertical-align: bottom;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.dropdown-menu {
+    display: none;
+    top: 50px;
+    right: 0;
+    position: fixed;
+    background-color: rgba(240, 248, 255, 0.95);
+    border-bottom: 1px solid black;
+    border-radius: 1rem 0 1rem 1rem;
+    width: 10rem;
+    border: 1px solid black;
+}
+
+nav ul li a,
+.dropdown-menu ul li a {
+    text-decoration: none;
+    color: darkblue;
+}
+
+nav ul li a:hover,
+.dropdown-menu ul li a:hover {
+    color: blue;
+}
+
+.dropdown-menu ul {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    gap: 0rem;
+}
+
+.dropdown-menu ul li {
+    width: 95%;
+    padding: 0.5rem 0;
+    text-align: center;
+}
+
+#navbar-toggle {
+    display: none;
+}
+
+nav button {
+    cursor: pointer;
+    background-color: aliceblue;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 1rem;
+    height: 40px;
+    width: 40px;
+    margin: 5px;
+    box-shadow: inset -2px -2px 2px rgba(0, 0, 0, 0.5);
+}
+
+nav button:active {
+    box-shadow: inset 2px 2px 2px rgba(0, 0, 0, 0.5);
+}
+
+@media only screen and (max-width: 600px) {
+    #navbar-toggle {
+        display: block;
+    }
+
+    .dropdown-menu.show-dropdown {
+        display: block;
+    }
+
+    nav {
+        justify-content: space-between;
+    }
+
+    nav ul {
+        display: none;
+    }
+}

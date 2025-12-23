@@ -1,0 +1,43 @@
+/* Styling used for the 404 page (404: Page not found) of the site */
+
+/*
+Page References:
+Since some of these properties are used multiple times in my css I have decided to include them at the top
+
+Box Shadow - Used to make the webite have a certain 3d quality to it
+https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow 
+Centering images using margin auto - I know margin auto should center an element however didnt realize for images 
+I needed to change it to a block level element first as it is originally an inline-block level element
+https://stackoverflow.com/questions/3015223/why-doesnt-marginauto-center-an-image
+
+For more references of my work using css please feel free to visit my github page 
+Most of my pinned work has screenshots showing off my work using html and css
+https://github.com/dburnham1212
+*/
+
+img {
+    margin: 1rem auto;
+    display: block;
+    height: 300px;
+    width: 300px;
+    border-radius: 1rem;
+}
+
+a {
+    background-color: aliceblue;
+    max-width: 300px;
+    display: block;
+    margin: auto;
+    text-align: center;
+    text-decoration: none;
+    color: darkblue;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+    margin: 1rem auto;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+a:hover {
+    color: blue;
+}

@@ -1,0 +1,47 @@
+
+<!-- How to include partials in your code in ejs, used so that I dont have to reprogram the navbar on each page
+https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433 -->
+<nav>
+    <!--Logo that is clickable to return to the homepage-->
+    <a href="/">
+        <img src="/images/cornwall-realtor-logo.jpg" alt="cornwall-realtor-logo" />
+    </a>
+    <!-- Regular set of links for larger resolutions -->
+    <ul>
+        <li>
+            <a href="/downtown">Downtown</a>
+        </li>
+        <li>
+            <a href="/northend">Northend</a>
+        </li>
+        <li>
+            <a href="/eastend">Eastend</a>
+        </li>
+        <li>
+            <a href="/riverdale">Riverdale</a>
+        </li>
+    </ul>
+    <!-- 
+    Dropdown toggle, only visible on lower resolutions 
+    Dropdown symbol - Used to figure out which symbol I should use for my dropdown button
+    https://www.w3schools.com/charsets/ref_utf_symbols.asp
+    -->
+    <button id="navbar-toggle">&#9776</button>
+</nav>
+<!-- Dropdown menu for smaller devices and resolutions -->
+<div id="dropdown-menu" class="dropdown-menu">
+    <ul>
+        <li>
+            <a href="/downtown">Downtown</a>
+        </li>
+        <li>
+            <a href="/northend">Northend</a>
+        </li>
+        <li>
+            <a href="/eastend">Eastend</a>
+        </li>
+        <li>
+            <a href="/riverdale">Riverdale</a>
+        </li>
+    </ul>
+</div>
